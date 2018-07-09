@@ -1,3 +1,6 @@
+# Project Ports
+* 10024 to 10027
+
 # Order of Events
 1. Web client initiates the communication by sending an HTTP request to the Web
 server. 
